@@ -75,7 +75,7 @@ export default function Layout() {
               href: "https://www.instagram.com/mathias.havbo",
             },
             {
-              icon: "Video",
+              icon: "Tiktok",
               href: "https://www.tiktok.com/@mathiashavboriis",
             },
           ]}
