@@ -21,7 +21,7 @@ export default function HeroSection(): React.JSX.Element {
             text: "Se træningsforløb",
             href: "#about",
           }}
-        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847512893-scxwmyn1.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787846647273-ftfuxlmj.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787846647273-cy76gsdi.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787846647274-p0x911am.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847512893-scxwmyn1.jpg"}]}
+        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847757555-px6nvqmg.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847757556-uh4af0fu.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847757557-2610jjyf.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847757557-m7dcpymq.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847757557-tmwul40h.jpg"}]}
         textAnimation="slide-up"
       />
         </SectionErrorBoundary>
