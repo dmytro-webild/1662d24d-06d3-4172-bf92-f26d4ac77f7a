@@ -27,7 +27,7 @@ export default function PricingSection(): React.JSX.Element {
                 text: "Book nu",
                 href: "https://www.puregym.dk/personlig-traener-book",
               },
-              imageSrc: "http://img.b2bpic.net/free-photo/psychotherapist-showing-rorschach-test-card-female-patient-clinic_23-2148036565.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787851682814-m40l2d1d.jpg",
             },
             {
               tag: "Transformation",
@@ -42,7 +42,7 @@ export default function PricingSection(): React.JSX.Element {
                 text: "Book nu",
                 href: "https://www.puregym.dk/personlig-traener-book",
               },
-              imageSrc: "http://img.b2bpic.net/free-photo/vlogger-making-sport-tutorials_23-2149151566.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787851495712-4rt56e3o.jpg",
             },
           ]}
           textAnimation="slide-up"
