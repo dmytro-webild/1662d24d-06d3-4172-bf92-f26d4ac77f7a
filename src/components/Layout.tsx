@@ -40,6 +40,14 @@ export default function Layout() {
 
   return (
     <StyleProvider buttonVariant="arrow" siteBackground="gridDots" heroBackground="cornerGlow">
+      <div 
+        className="fixed inset-0 -z-50 pointer-events-none bg-cover bg-center bg-no-repeat bg-fixed"
+        style={{
+          backgroundImage: `url('https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787846647270-imnfh4p7.jpg')`,
+        }}
+      >
+        <div className="absolute inset-0 bg-black/45" />
+      </div>
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFullscreenStatic
