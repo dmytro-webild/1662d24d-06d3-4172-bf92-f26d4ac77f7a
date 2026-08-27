@@ -66,7 +66,7 @@ export default function Layout() {
       <SectionErrorBoundary name="footer">
         <FooterMinimal
           brand="Mathias Havbo Fitness"
-          copyright="© 2024 Mathias Havbo Fitness. Alle rettigheder forbeholdes."
+          copyright="© 2026 Mathias Havbo Fitness. Alle rettigheder forbeholdes."
           socialLinks={[
             {
               icon: "Youtube",
