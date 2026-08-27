@@ -98,27 +98,7 @@ const TestimonialsInline = () => {
                     className="w-full h-full object-cover"
                   />
 
-                  <div className="absolute inset-x-4 bottom-4 xl:inset-x-5 xl:bottom-5 2xl:inset-x-6 2xl:bottom-6 flex flex-col gap-1 xl:gap-2 2xl:gap-3 p-4 xl:p-5 2xl:p-6 card rounded backdrop-blur-sm">
-                    <div className="flex gap-1.5 mb-1">
-                      {Array.from({ length: 5 }).map((_, index) => (
-                        <Star
-                          key={index}
-                          className={cls(
-                            "size-5 text-accent",
-                            index < testimonial.rating ? "fill-accent" : "fill-transparent"
-                          )}
-                          strokeWidth={1.5}
-                        />
-                      ))}
-                    </div>
 
-                    <span className="text-2xl font-semibold leading-snug truncate">{testimonial.name}</span>
-
-                    <div className="flex flex-col">
-                      <span className="text-base leading-snug truncate">{testimonial.role}</span>
-                      <span className="text-base leading-snug truncate">{testimonial.company}</span>
-                    </div>
-                  </div>
                 </div>
               ))}
             </div>
