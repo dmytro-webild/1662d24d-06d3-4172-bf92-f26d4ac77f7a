@@ -2,6 +2,7 @@ import FooterMinimal from '@/components/sections/footer/FooterMinimal';
 import NavbarFullscreenStatic from '@/components/ui/NavbarFullscreenStatic';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
+import CursorTracker from "@/components/custom/CursorTracker";
 import { Outlet } from 'react-router-dom';
 import { StyleProvider } from "@/components/ui/StyleProvider";
 
@@ -48,6 +49,7 @@ export default function Layout() {
         <div className="absolute inset-0 bg-black/45" />
       </div>
       <SiteBackgroundSlot />
+      <CursorTracker />
       <SectionErrorBoundary name="navbar">
         <NavbarFullscreenStatic
           logo="Mathias Havbo"
