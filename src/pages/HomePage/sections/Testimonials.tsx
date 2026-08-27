@@ -10,48 +10,12 @@ export default function TestimonialsSection(): React.JSX.Element {
     <div id="testimonials" data-section="testimonials">
         <SectionErrorBoundary name="testimonials">
               <TestimonialMarqueeOverlayCards
-          tag="Succeshistorier"
-          title="Klienter der har gjort en forskel"
-          description="Se hvordan andre har forvandlet deres hverdag med Mathias."
-          testimonials={[
-            {
-              name: "Morten Jensen",
-              role: "Kontoransat",
-              company: "PureGym",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-fit-man-gym_23-2150289978.jpg",
-            },
-            {
-              name: "Sarah Nielsen",
-              role: "Studerende",
-              company: "PureGym",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-fitness-woman-sportswear-with-headband-showing-clipboard-with-blank-pages-pointing-with-pen-it-smiling-friendly-standing-orange-wall_141793-50079.jpg",
-            },
-            {
-              name: "Jens Hansen",
-              role: "Selvstændig",
-              company: "PureGym",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-women-taking-selfie_23-2149338051.jpg",
-            },
-            {
-              name: "Lone Jensen",
-              role: "Lærer",
-              company: "PureGym",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-coach-helping-girl_23-2150363720.jpg",
-            },
-            {
-              name: "Peter Holm",
-              role: "IT-arkitekt",
-              company: "PureGym",
-              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-people-doing-pilates_23-2150678648.jpg",
-            },
-          ]}
-          textAnimation="fade-blur"
-        />
+        tag="Om Mathias"
+        title="Træning, Livsstil & Hverdag"
+        description="Et kig bag kulisserne i min egen hverdag med styrketræning, løb og afbalanceret livsstil."
+        testimonials={[{"role":"Personlig Træner","name":"Mathias Havbo","imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847512891-dmcf5oo1.jpg","rating":5,"company":"Træning & Balance"},{"name":"Mathias Havbo","role":"Personlig Træner","rating":5,"company":"Styrke & Disciplin","imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847512892-txeegri5.jpg"},{"rating":5,"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847512893-scxwmyn1.jpg","company":"Løb & Energi","role":"Personlig Træner","name":"Mathias Havbo"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847512893-fvuidd8t.jpg","role":"Personlig Træner","rating":5,"company":"Hverdag & Balance","name":"Mathias Havbo"},{"company":"Livskvalitet","imageSrc":"https://storage.googleapis.com/webild/users/user_3IGXlaXlioq6ONKLHi0xZQaDXvW/uploaded-1787847512894-p1sksbfy.jpg","name":"Mathias Havbo","rating":5,"role":"Personlig Træner"}]}
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
