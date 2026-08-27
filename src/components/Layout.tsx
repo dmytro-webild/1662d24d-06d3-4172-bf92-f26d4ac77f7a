@@ -64,15 +64,19 @@ export default function Layout() {
       <SectionErrorBoundary name="footer">
         <FooterMinimal
       brand="Mathias Havbo Fitness"
-      copyright="© 2024 PureGym. Alle rettigheder forbeholdes."
+      copyright="© 2024 Mathias Havbo Fitness. Alle rettigheder forbeholdes."
       socialLinks={[
         {
-          icon: Instagram,
-          href: "#",
+          icon: "Youtube",
+          href: "https://www.youtube.com/@l0adfitness",
         },
         {
-          icon: Facebook,
-          href: "#",
+          icon: "Instagram",
+          href: "https://www.instagram.com/mathias.havbo",
+        },
+        {
+          icon: "Video",
+          href: "https://www.tiktok.com/@mathiashavboriis",
         },
       ]}
     />
